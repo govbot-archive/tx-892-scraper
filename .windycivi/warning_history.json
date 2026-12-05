@@ -1,0 +1,14 @@
+{
+  "2026-12-05": {
+    "warning_count": 30,
+    "error_count": 1,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "22:56:20 WARNING openstates: Skipping public hearing action with no date",
+      "22:56:21 WARNING openstates: Skipping public hearing action with no date",
+      "22:56:22 WARNING openstates: Skipping public hearing action with no date"
+    ],
+    "failure_type": "NONE",
+    "error_summary": ""
+  }
+}
